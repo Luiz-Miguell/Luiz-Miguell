@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Back-end`**
 
-Me chamo Luiz Miguel, tenho 20 anos e sou natural de Pernambuco. Concluí o ensino médio no Senac, com o curso técnico em Logística. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UBEC.
+Me chamo Luiz Miguel, tenho 20 anos e sou natural de Pernambuco. Concluí o ensino médio no Senac, com o curso técnico em Logística. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UCB.
 
 
 ---
